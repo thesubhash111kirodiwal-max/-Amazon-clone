@@ -1,0 +1,36 @@
+
+body{
+    margin-top: 200px;
+    margin-left: 200px;
+}
+
+
+.box{
+    height: 400px;
+    width: 500px;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+}
+
+.box-img{
+
+    height: 300px;
+    width: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    justify-content: space-evenly;
+    
+}
+
+.b1{
+    height: 100px;
+    width: 180px;
+    background-size: cover;
+    padding-left: 2px;
+}
+.item{
+    align-items: center;
+}
